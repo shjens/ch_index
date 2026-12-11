@@ -1,7 +1,7 @@
 {
     "meta": {
         "name": "Swiss Custom Index",
-        "last_updated": "2026-12-10",
+        "last_updated": "2026-12-11",
         "base_value": 100,
         "base_calculation_value": 7733.17,
         "start_date": "2020-11-01",
@@ -28,10 +28,11 @@
         }
     },
     "latest": {
-        "date": "2026-12-10",
-        "value": 111.4
+        "date": "2026-12-11",
+        "value": 110.81
     },
     "history": {
+        "2026-12-11": 110.81,
         "2026-12-10": 111.4,
         "2026-12-09": 111.75,
         "2026-12-08": 111.5,
